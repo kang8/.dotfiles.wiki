@@ -1,6 +1,6 @@
 Welcome to the .dotfiles wiki!
 
-## ibus-daemon
+## ibus-daemon(rime)
 
 refresh ibus-daemon:
 
